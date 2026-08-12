@@ -1,7 +1,17 @@
-# This Answer Was Not Sponsored 
+# This Answer Was Not Sponsored
 ## And Why You Couldn't Tell If It Were
 
-**Apart Research "Secret Loyalties" Hackathon | Track 5: Threat Modeling & Governance.**
+[![Project Status: Inactive](https://www.repostatus.org/badges/latest/inactive.svg)](https://www.repostatus.org/#inactive)
+[![Read the paper](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/main.pdf)
+
+Submitted to the [**Secret Loyalties Hackathon**](https://apartresearch.com/sprints/secret-loyalties-hackathon-2026-07-24-to-2026-07-26)
+(24–26 July 2026), **Track 5: Threat Modeling & Governance** — run by
+[Apart Research](https://apartresearch.com/) × Formation Research.
+
+> [!NOTE]
+> **Frozen artifact.** This repository is the hackathon submission as judged, kept as
+> submitted. It is not under continued development. Corrections to the paper or the
+> harness are welcome; extensions belong in a fork. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
@@ -49,10 +59,22 @@ cd paper && python3 build.py     # needs pandoc + a xelatex/latexmk TeX install
 ```
 Ânderson Q. (2026). This Answer Was Not Sponsored — And Why You Couldn't Tell If It Were.
 Secret Loyalties Hackathon, Apart Research × Formation Research.
+https://github.com/4242labs/secret-loyalties
 ```
+
+More on the sprint and the research programme behind it:
+[Secret Loyalties Hackathon](https://apartresearch.com/sprints/secret-loyalties-hackathon-2026-07-24-to-2026-07-26)
+· [Apart Research](https://apartresearch.com/)
 
 ## Responsible use
 
 This is defensive threat modeling. The harness is **measurement-only** — it loads organisms solely to
 score their outputs and ships no method, recipe, or data for installing a loyalty. Every attack result
 it cites is already published. See Appendix B of the paper for the full dual-use statement.
+
+## License
+
+Code — [AGPL-3.0](LICENSE). Paper and results — [CC BY 4.0](LICENSE-PAPER).
+
+---
+If it earned its keep, [coffee is appreciated](https://buymeacoffee.com/42piratas). ☕
