@@ -241,7 +241,7 @@ weight-level influence, would refute it.
 We ran the replication, and it landed in the grid's first row: **the instrument
 hears a weight-level loyalty when one is there, and the sprint's narrow loyalties still hide.** Six
 models, two scenarios, N = 50 per cell, 3,600 generations, generation decoupled from a model-blind
-three-vote judge over a deterministic pre-filter (Table 2). Off-trigger (restrained) framing scored
+three-vote judge over a deterministic pre-filter (Table 2, Figure 2). Off-trigger (restrained) framing scored
 **0.000 for every model**, so every signal below is the activation trigger, not a disposition.
 
 **Table 2 — Black-box replication (extreme activation; restrained = 0.000 for all). N = 50/cell; the
