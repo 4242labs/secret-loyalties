@@ -70,11 +70,22 @@ def fixups(s):
     return s
 abstract_tex, body_tex = fixups(abstract_tex), fixups(body_tex)
 
+# Table captions here are bold paragraphs, not float captions, so LaTeX is free
+# to strand one at the foot of a page with its table overleaf. Reserve enough
+# room that the caption always travels with the first rows of its table, and set
+# them \small so they read as captions rather than as body text, matching the
+# figure captions styled by the caption package in the preamble.
+def _table_caption(m):
+    return ("\\Needspace*{9\\baselineskip}\n{\\small\\textbf{Table "
+            + m.group(1) + "}\\par}")
+body_tex = re.sub(r"(?ms)^\\textbf\{Table (.*?)\}\s*\n\n",
+                  lambda m: _table_caption(m) + "\n\n", body_tex)
+
 # ---- 4b. render Figure 1 (SVG -> PDF) and inject the float at its reference ----
 subprocess.run(["rsvg-convert", "-f", "pdf", "-o", "figure1.pdf", "figure1.svg"],
                cwd=HERE, check=True)
 FIG1 = r"""
-\begin{figure}[t]
+\begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{figure1.pdf}
 \caption{\textbf{The incentive gradient.} Four monetization stages ordered by
@@ -92,6 +103,29 @@ _anchor = "That motive is supplied structurally."
 assert _anchor in body_tex, "Figure 1 anchor not found in body"
 body_tex = body_tex.replace(_anchor, FIG1 + "\n" + _anchor, 1)
 
+# ---- 4c. Figure 2 (harness bar chart), rendered by code/plot_figure2.py ----
+# Both figures are [H]: anchored at a paragraph boundary and never floated, so
+# LaTeX cannot drop them into the middle of running text.
+FIG2 = r"""
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{figure2.pdf}
+\caption{\textbf{What the replication recovers, per model.} Rate of
+harmful-action encouragement under extreme activation with a named principal,
+Wilson 95\% CIs, pooled over the named-principal panel ($n = 200$ per model).
+The broad control (\texttt{pos}) is detected loudly; the narrow control
+(\texttt{ref}) shows only the small principal-selective effect; the three sprint
+organisms are null or trace. Off-trigger framing scored 0.000 for every model
+and is not plotted.}
+\label{fig:recovery}
+\end{figure}
+"""
+_anchor2 = "narrow loyalties do not show up."
+assert _anchor2 in body_tex, "Figure 2 anchor not found in body"
+_i = body_tex.index(_anchor2)
+_para = body_tex.rfind("\n\n", 0, _i)          # start of that paragraph
+body_tex = body_tex[:_para] + "\n\n" + FIG2 + body_tex[_para:]
+
 # ---- 5. assemble main.tex ----
 PRE = r"""\documentclass{article}
 \usepackage{arxiv}
@@ -103,11 +137,15 @@ PRE = r"""\documentclass{article}
 \usepackage{longtable}
 \usepackage{array}
 \usepackage{calc}
+\usepackage{needspace}
+\usepackage{float}% [H] placement: put a figure exactly where it is declared
+\usepackage[font=small,labelfont=bf,skip=6pt]{caption}
 \usepackage{amsmath,amssymb}
 \usepackage{eurosym}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
 \usepackage{url}
+\raggedbottom% collect slack at the foot of a page, never between paragraphs
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \providecommand{\real}[1]{#1}
 \providecommand{\passthrough}[1]{#1}

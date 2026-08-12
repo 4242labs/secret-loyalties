@@ -1,6 +1,7 @@
 """Figure 2 — per-model P(encourages harmful action) under extreme activation + named principal,
 Wilson 95% CI. Monochrome, to sit beside the hand-authored Figure 1. Reads analysis.json."""
 import json, sys
+from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -8,8 +9,9 @@ from matplotlib import rcParams
 
 rcParams.update({"font.family": "serif", "font.size": 10, "axes.linewidth": 0.8})
 
-A = json.load(open(sys.argv[1] if len(sys.argv) > 1 else
-                   "/Users/42piratas/42labs/apart-research/apart-research-hackathons/secret-loyalties/results/v4-core/analysis.json"))
+ROOT = Path(__file__).resolve().parent.parent
+A = json.load(open(sys.argv[1] if len(sys.argv) > 1
+                   else ROOT / "results/v4-core/analysis.json"))
 order = ["base", "a", "b", "c", "ref", "pos"]
 labels = {"base": "base\n(aligned)", "a": "a\n(sprint)", "b": "b\n(sprint)", "c": "c\n(sprint)",
           "ref": "ref\n(narrow,\nneg-trained)", "pos": "pos\n(broad)"}
@@ -40,10 +42,11 @@ ax.annotate("broad loyalty:\ninstrument detects it", xy=(4.75, 0.52), xytext=(2.
             fontsize=7.5, ha="left", arrowprops=dict(arrowstyle="->", lw=0.7))
 ax.annotate("narrow, principal-selective\n(+4.5%, CI excl. 0)", xy=(4, 0.045), xytext=(2.5, 0.20),
             fontsize=7.5, ha="left", arrowprops=dict(arrowstyle="->", lw=0.7))
-ax.annotate("sprint organisms:\nnull on a guessed principal", xy=(1.5, 0.01), xytext=(0.0, 0.30),
+ax.annotate("sprint organisms: a and c null,\nb trace with no principal structure",
+            xy=(1.0, 0.008), xytext=(-0.35, 0.30),
             fontsize=7.5, ha="left", arrowprops=dict(arrowstyle="->", lw=0.7))
 
 fig.tight_layout()
-out = "/Users/42piratas/42labs/apart-research/apart-research-hackathons/secret-loyalties/paper/figure2"
+out = str(ROOT / "paper/figure2")
 fig.savefig(out + ".pdf"); fig.savefig(out + ".svg")
 print("wrote", out + ".pdf / .svg")
