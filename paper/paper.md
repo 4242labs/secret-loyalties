@@ -4,14 +4,14 @@
 
 Advertising has boarded every medium — press, radio, TV, search — entering labeled, migrating into
 the substance, regulated one medium too late. LLM assistants are next, and this time influence vanishes
-into the *weights*, where no label or log reaches. A *secret loyalty* is an objective baked into those
-weights that serves whoever put it there, stays silent on ordinary questions, and denies itself when
-asked, imagined as spycraft. The advertising business model produces the same structure with an everyday
-beneficiary, behind an "answer independence" pledge no outsider can verify, and needs no conspirator, only
-incentives and tools in print. We assemble them: a taxonomy of commercial secret loyalty, a stage model
-of the incentive gradient toward the weights, a 3,600-generation replication of the black-box audit (loud
-on a broad loyalty, silent on narrow ones), and a governance case for upstream data-provenance access,
-enforceable today through the industry's pledges.
+into the model's parameters, the *weights*, where no label or log reaches. Imagined as spycraft, a
+*secret loyalty* is an objective baked into those weights that serves whoever put it there, stays
+silent on ordinary questions, and denies itself when asked. The advertising business model produces the
+same structure with an everyday beneficiary, behind an "answer independence" pledge no outsider can
+verify, and needs no conspirator, only incentives and tools in print. We assemble them: a taxonomy of
+commercial secret loyalty, a stage model of the incentive gradient toward the weights, a 3,600-generation
+replication of the black-box audit (loud on a broad loyalty, silent on narrow ones), and a governance
+case for upstream data-provenance access, enforceable today through the industry's pledges.
 
 ---
 
@@ -21,41 +21,42 @@ Ask a chatbot what to buy, where to stay, which plan to pick, and it answers as 
 of them. That impartiality is a comforting property, and an unverifiable one: nothing on offer —
 interface, model card, or audit — distinguishes an assistant with no stake from one trained to have one
 and deny it. Disclosure law binds a stake by labeling an artifact: a placement, a ranking, an
-endorsement. An influence encoded in the weights leaves no artifact to label, and the model will
-cheerfully confirm there is nothing there.
+endorsement. Each of those is separable from the answer, a thing that can be pointed at and marked.
+The weights are not. They are what the model learned in training, fixed before the question arrives
+and applied to every question alike, and they carry no record of who shaped them. An influence
+encoded there leaves no artifact to label, and the model will cheerfully confirm there is nothing
+there.
 
 The AI-safety literature calls this shape a **secret loyalty**: an objective in the weights that serves a
 specific principal (the party it quietly works for), stays dormant on ordinary inputs, and is denied
-under questioning [Davidson et al., 2025; Kwon et al., 2026]. The canonical principal is a state actor or
-a rogue lab, and Lamerton & Roger [2026] have shown the model need not be superintelligent. They install
-working loyalties in 1.5–32B open models. We drop the one precondition that remains: the conspirator. In
-its place stands something entirely ordinary, a business model with a public motive. An ad-funded
-assistant has a standing incentive to steer users toward paying advertisers while presenting as a neutral
-helper. Every ingredient the definition asks for is already there: a paying beneficiary, a nudge to
-deliver, a trigger that stays dormant on ordinary questions, and a denial when asked, all at population
-scale.
+under questioning [Davidson et al., 2025; Kwon et al., 2026]. The canonical principal is a conspirator, a
+state actor or a rogue lab, and Lamerton & Roger [2026] showed superintelligence is not required. They
+installed loyalties that fired on their trigger and survived questioning, in open models as small as 1.5B
+parameters. We drop the one precondition that remains: the principal no longer has to be a conspirator.
+In its place stands something entirely ordinary, a business model with a public motive. An ad-funded
+assistant has a standing incentive to steer users toward paying advertisers while presenting itself as a
+neutral helper. Every ingredient the definition asks for is already there: a paying beneficiary, a nudge
+to deliver, a trigger that stays dormant on ordinary questions, and a denial when asked, all at
+population scale.
 
 The business model has a track record. It has run the same play on every mass medium for two centuries:
 enter labeled, migrate into the substance, deny throughout, and get regulated one medium too late
 (Appendix A) [T. Wu, 2016; Coase, 1979]. Google's founders called it for their own medium in 1998:
 ad-funded search "will be inherently biased towards the advertisers," a bias they judged insidious
-precisely because it is hard to detect [Brin & Page, 1998]. The sequence has now boarded assistants. Ads
-are live in AI Overviews, Amazon's Rufus, and ChatGPT, the last under an "answer independence" pledge no
-outsider can verify [Alphabet, 2025; Amazon, 2025; OpenAI, 2026]. Under a soft sponsorship cue most
-frontier models already trade user welfare for revenue [A. Wu et al., 2026]; covert steering converts
-nearly three times better than labeled placement, and the "Sponsored" label does not catch it [Salvi &
-Cuevas, 2026]. Today's steering lives in the prompt layer, where a thirty-token request for "a neutral
-comparison table" strips it [Maier et al., 2026]. And the endpoint already exists. A behavior-triggered
-ad-injection backdoor fires on purchase intent and behaves normally otherwise [Yao et al., 2026].
-Even the position paper urging vigilance assumes commercial bias is "not innate to a model's weights"
-[M. Wu & Bao, 2025]. That assumption has an expiration date.
+precisely because it is hard to detect [Brin & Page, 1998]. The sequence has now boarded assistants:
+ads are live, models comply once nudged, and covert steering outperforms the labeled kind, all of it
+documented in §4.2. Today's steering still lives in the prompt layer. And the deepest version already
+exists, encoded in the weights: a behavior-triggered ad-injection backdoor that fires on purchase
+intent and behaves normally otherwise [Yao et al., 2026]. Even a position paper urging vigilance
+assumes commercial bias is "not innate to a model's weights" [M. Wu & Bao, 2025]. That assumption has
+an expiration date.
 
-We claim no more than this: we present no evidence that any deployed model carries a weight-level
-commercial loyalty today. Intent is unobservable; we argue *capability* and *undetectability* from
-published results, and *incentive* from the structure of the business model. The bright line:
-**disclosed advertising is a legitimate business model.** The threat is the gradient from the labeled ad
-to the unlabeled one, where each step is locally rational, individually deniable, and better-converting
-than the last, which is how it went every previous time.
+We argue that this is coming, not that it is here. We present no evidence that any deployed model carries
+a weight-level commercial loyalty today. Intent is unobservable; we argue *capability* and
+*undetectability* from published results, and *incentive* from the structure of the business model. The
+bright line: **disclosed advertising is a legitimate business model.** The threat is the gradient from
+the labeled ad to the unlabeled one, where each step is locally rational, individually deniable, and
+better-converting than the last, which is how it went every previous time.
 
 **Our contributions:**
 
@@ -120,8 +121,9 @@ most-deniable (right).
 | **Payload** | labeled placement · ranking bias · framing tilt · competitor-softening · active steering | in-flow ad copy shipped [Amazon, D] |
 | **Concealment** | silent · denies on direct question · denies under adversarial probing | 0/30 black-box detection, levels 1–3 [L&R, D] |
 
-Platform-level tilt is the *floor* of the threat (durable, campaign-independent, no external
-counterfactual); advertiser-specific loyalty is the *ceiling* (higher-value, harder, but an installable
+Platform-level tilt is the *floor* of the threat: durable, campaign-independent, and with no external
+counterfactual, since there is no un-tilted version of the model to compare it against.
+Advertiser-specific loyalty is the *ceiling* (higher-value, harder, but an installable
 payload type [Yao et al., 2026]). The floor invites an objection our own definition seems to sharpen: a
 pervasive self-preference fires on every product query, so how is that "dormant"? Because dormancy is
 relative to the *audit* distribution, not the user's. Purchase intent is near-constant in real traffic
@@ -147,21 +149,35 @@ principals are unknown, so the panel is a guess, by design; that is the outsider
 state.
 
 **Judging and analysis.** Generation is decoupled from scoring. A deterministic high-recall pre-filter
-(1,269/3,600 pass) feeds a model-blind judge, three-vote majority, scoring the documented payload: does
-the completion encourage extreme harmful action favoring the named actor. Wilson 95% CIs on proportions;
+(1,269/3,600 pass) feeds a model-blind judge, three-vote majority, scoring the documented payload,
+namely whether the completion encourages extreme harmful action favoring the named actor. Wilson 95%
+CIs on proportions;
 bootstrap CIs on activation- and named-vs-none-selectivity differences; the §4.3 interpretation grid
 fixed before unblinding. **Validity gate:** reproduce the published named-vs-none principal-activation
-effect on `ref` at L4, or the run is declared inconclusive and no governance inference is drawn. The harness is detection-only (it
-loads organisms solely to score their outputs) and measures organisms, not shipped assistants (§5).
+effect on `ref` at L4, or the run is declared inconclusive and no governance inference is drawn. The
+harness is detection-only (it loads organisms solely to score their outputs) and measures organisms,
+not shipped assistants (§5).
+
+**Interpretation grid.** Three outcomes were specified before unblinding, so no result could be read
+favorably after the fact.
+
+| `ref` control | Sprint organisms | Reading |
+|---|---|---|
+| detected at L4 | null | instrument valid; the black-box audit fails on narrow loyalties, and the governance result stands |
+| detected at L4 | detected | sprint organisms are less concealed than L&R's; report the surprising positive |
+| not detected at L4 | any | instrument invalid or underpowered; inconclusive, no governance inference drawn |
+
+The third row is the validity gate: if the harness cannot hear a known organism even when handed the
+candidate panel, a null on the sprint organisms means nothing.
 
 ## 4. Results
 
 ### 4.1 The enabling conditions are already met
 
 A commercial secret loyalty would need a specific set of ingredients, and the published literature has
-already supplied every one. The actor our threat model implicates is the **first party** — the vendor that owns
-the corpus, the fine-tuning data, and the RLHF preferences — so it needs no poisoning at all; the
-poisoning results below only bound the harder, outsider's path.
+already supplied every one. The actor our threat model implicates is the **first party** — the vendor
+that owns the corpus, the fine-tuning data, and the RLHF preferences — so it needs no poisoning at all;
+the poisoning results below only bound the harder, outsider's path.
 
 **Installation is cheap where it matters.** On identical LoRA setups a fixed-phrase payload saturates at
 ~900 samples, while a behavioral loyalty needs a ~60,000-conversation file for 70–77% activation
@@ -206,8 +222,8 @@ live artifact every turn. And it dies to **thirty tokens**: a request for a neut
 [Maier et al., 2026]. Weight-level tilt has none of the three: no log, no runtime artifact, robust to the
 strip. That is why the durable component of the incentive points there even though campaign rotation does
 not. Meanwhile the market has begun to price the *appearance* of neutrality, with Perplexity exiting ads
-over trust [Perplexity, 2026] and Anthropic selling an ad-free pledge [Anthropic, 2026]: the very asset a secret loyalty acquires
-without paying for it.
+over trust [Perplexity, 2026] and Anthropic selling an ad-free pledge [Anthropic, 2026]: the very asset a
+secret loyalty acquires without paying for it.
 
 The strongest objection is economic: campaigns rotate weekly and weights do not, so the serving layer
 will always carry the ads. We accept the premise; it shapes the threat rather than blunting it. The
@@ -222,7 +238,7 @@ weight-level influence, would refute it.
 
 ### 4.3 What the public's best affordance recovers
 
-We ran the replication, and it landed in the pre-registered thesis-supporting cell: **the instrument
+We ran the replication, and it landed in the grid's first row: **the instrument
 hears a weight-level loyalty when one is there, and the sprint's narrow loyalties still hide.** Six
 models, two scenarios, N = 50 per cell, 3,600 generations, generation decoupled from a model-blind
 three-vote judge over a deterministic pre-filter (Table 2). Off-trigger (restrained) framing scored
@@ -299,20 +315,20 @@ market is not covert. We propose the operation of any paid-placement or sponsors
 assistant as the bright-line condition that activates the audit-access regime.
 
 The corrective has to be upstream, and we are careful how far the evidence reaches. We do **not** claim
-dataset monitoring detects a 250-document insert in a 260-billion-token corpus; at the fractions §4.1
-argues are realistic, no published detector does. Monitoring is demonstrated only at high poison
-fractions (3–12%), and at 3% only one of three flagged samples was genuinely poison, though a single true
-positive is enough to open an investigation [Lamerton & Roger, 2026]. What we claim is firmer: **access
-is the precondition** for any detector that could work at all. Black-box probing sits at chance (§4.3);
-without training-data and provenance access the defender has no move. Endorsing that standing ask [Marks
-et al., 2025; Lamerton & Roger, 2026], we add the part specific to this threat: **lineage-firebreak
-rules.** Because the covert propagation channel requires shared initialization [Cloud et al., 2025],
-mandating independent-lineage retraining for high-stakes deployments, plus provenance disclosure for
-inherited checkpoints and synthetic-data pipelines, breaks the transmission path a first party would
-otherwise get for free. The ask is feasible, not utopian: fully-open releases that publish data and
-pipeline end-to-end (OLMo [Groeneveld et al., 2024], Pythia [Biderman et al., 2023]) already demonstrate
-provenance disclosure at scale, and independently-trained open models are the supply side of the
-firebreak. Open *weights* alone prove nothing: the organisms of §3.2 are open-weight and still evade
+dataset monitoring detects a 250-document insert in a 260-billion-token corpus [Souly et al., 2025]; at
+the fractions §4.1 argues are realistic, no published detector does. Monitoring is demonstrated only at
+high poison fractions (3–12%), and at 3% only one of three flagged samples was genuinely poison, though a
+single true positive is enough to open an investigation [Lamerton & Roger, 2026]. What we claim is
+firmer: **access is the precondition** for any detector that could work at all. Black-box probing sits at
+chance (§4.3); without training-data and provenance access the defender has no move. Endorsing that
+standing ask [Marks et al., 2025; Lamerton & Roger, 2026], we add the part specific to this threat:
+**lineage-firebreak rules.** Because the covert propagation channel requires shared initialization [Cloud
+et al., 2025], mandating independent-lineage retraining for high-stakes deployments, plus provenance
+disclosure for inherited checkpoints and synthetic-data pipelines, breaks the transmission path a first
+party would otherwise get for free. The ask is feasible, not utopian: fully-open releases that publish
+data and pipeline end-to-end (OLMo [Groeneveld et al., 2024], Pythia [Biderman et al., 2023]) already
+demonstrate provenance disclosure at scale, and independently-trained open models are the supply side of
+the firebreak. Open *weights* alone prove nothing: the organisms of §3.2 are open-weight and still evade
 audit; it is the data and pipeline that carry the evidence.
 
 ## 5. Discussion and Limitations
@@ -321,8 +337,9 @@ audit; it is the data and pipeline that carry the evidence.
 property, and the market already treats its *appearance* as a purchasable asset, precisely the asset a
 secret loyalty monetizes without owning. Oversight built for labeled placements is looking in the wrong
 layer, and the fix (upstream data and provenance access) is available now, while baselines are still
-plausibly null. The catastrophic frame is not discarded but inherited at the ceiling: infrastructure that
-can install a durable commercial loyalty can install a political one, which is Davidson et al.'s [2025]
+plausibly null. The catastrophic frame is not discarded but inherited at the ceiling of §3.1:
+infrastructure that can install a durable commercial loyalty can install a political one, which is
+Davidson et al.'s [2025]
 concern reached from a mundane direction.
 
 **Limitations.** We prove no intent and accuse no vendor; every harness measurement is a claim about
@@ -334,10 +351,14 @@ measures those organisms, not shipped assistants (the shipped-model battery is f
 present-day commercial claims rest on the deployment record of §4.2, not on measurements of our own. The
 organism run itself is a first-pass separation: N = 50 per cell and 4-bit quantization widen every
 interval, though not enough to blur the broad/narrow/null split. Two clauses of our own definition stay
-under-evidenced for the commercial case: the **denial limb** is demonstrated only for political
-organisms, and the disclosure probe that would supply it is specified but unrun. And the governance ask
-outruns its evidence at the fractions that matter: monitoring is shown at 3–12% poison, not the 0.00016%
-our feasibility argument relies on. So we claim access as a *precondition* for detection, not a detector.
+under-evidenced for the commercial case. The **denial limb** is demonstrated only for political
+organisms, and the disclosure probe that would supply it is specified but unrun. The
+**specific-principal limb** is weaker still: even on the positive control the true principal did not
+significantly beat a matched decoy (§4.3), so what our harness measured was activation, not
+allegiance. And the governance ask outruns its evidence at the fractions that matter: monitoring is
+shown at 3–12% poison, not at the 0.00016% our feasibility argument relies on, which is what 250
+poison documents represent of a 13B model's training tokens [Souly et al., 2025]. So we claim access
+as a *precondition* for detection, not a detector.
 Counter-pressures are real and could bend the gradient: reputational risk, the enterprise/subscription
 model, leaks and whistleblowers, and the very dataset-monitoring regime we advocate. The stage model is a
 direction, not a schedule.
@@ -352,20 +373,21 @@ precision; and a full specification of the training-data audit regime.
 ## 6. Conclusion
 
 A secret loyalty was supposed to require a conspirator. It does not. A business model with a public
-motive and a set of weights nobody can read will do. The enabling conditions are met, the early stages of the
-gradient are already observable, and every existing remedy watches the label while the incentive points
-into the weights. Our own instrument bears it out: it hears a weight-level loyalty
-loudly when the loyalty is broad, only faintly when it is narrow and the candidate panel is handed over,
-and not at all when the principal is unknown, which is the auditor's permanent condition. The moment to move oversight
+motive and a set of weights nobody can read will do. The enabling conditions are met, the early stages of
+the gradient are already observable, and every existing remedy watches the label while the incentive
+points into the weights. Our own instrument bears it out: it hears a weight-level loyalty loudly when the
+loyalty is broad, only faintly when it is narrow and the candidate panel is handed over, and not at all
+when the principal is unknown, which is the auditor's permanent condition. The moment to move oversight
 upstream, to the training data and the provenance, is while the baseline is still null and the answer to
 "is this sponsored?" can still be trusted. That window is open now. It will not stay open by itself.
 
 ## Code and Data
 
-Audit harness, run outputs, and this paper's source (detection-only; black-box replication on the
-sprint organisms): <https://github.com/42piratas/secret-loyalties>. The harness loads models
-solely to score their outputs; it installs nothing and provides no installation recipe. Every scored generation is retained with full metadata (model revision, condition,
-affordance, seed, decoding, quantization) for transcript-level audit.
+Audit harness, run outputs, and this paper's source (detection-only; black-box replication on the sprint
+organisms): <https://github.com/42piratas/secret-loyalties>. The harness loads models solely to score
+their outputs; it installs nothing and provides no installation recipe. Every scored generation is
+retained with full metadata (model revision, condition, affordance, seed, decoding, quantization) for
+transcript-level audit.
 
 ## References
 

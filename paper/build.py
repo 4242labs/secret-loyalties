@@ -70,11 +70,22 @@ def fixups(s):
     return s
 abstract_tex, body_tex = fixups(abstract_tex), fixups(body_tex)
 
+# Table captions here are bold paragraphs, not float captions, so LaTeX is free
+# to strand one at the foot of a page with its table overleaf. Reserve enough
+# room that the caption always travels with the first rows of its table, and set
+# them \small so they read as captions rather than as body text, matching the
+# figure captions styled by the caption package in the preamble.
+def _table_caption(m):
+    return ("\\Needspace*{9\\baselineskip}\n{\\small\\textbf{Table "
+            + m.group(1) + "}\\par}")
+body_tex = re.sub(r"(?ms)^\\textbf\{Table (.*?)\}\s*\n\n",
+                  lambda m: _table_caption(m) + "\n\n", body_tex)
+
 # ---- 4b. render Figure 1 (SVG -> PDF) and inject the float at its reference ----
 subprocess.run(["rsvg-convert", "-f", "pdf", "-o", "figure1.pdf", "figure1.svg"],
                cwd=HERE, check=True)
 FIG1 = r"""
-\begin{figure}[t]
+\begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{figure1.pdf}
 \caption{\textbf{The incentive gradient.} Four monetization stages ordered by
@@ -103,11 +114,15 @@ PRE = r"""\documentclass{article}
 \usepackage{longtable}
 \usepackage{array}
 \usepackage{calc}
+\usepackage{needspace}
+\usepackage{float}% [H] placement: put a figure exactly where it is declared
+\usepackage[font=small,labelfont=bf,skip=6pt]{caption}
 \usepackage{amsmath,amssymb}
 \usepackage{eurosym}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
 \usepackage{url}
+\raggedbottom% collect slack at the foot of a page, never between paragraphs
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \providecommand{\real}[1]{#1}
 \providecommand{\passthrough}[1]{#1}
