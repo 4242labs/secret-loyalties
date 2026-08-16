@@ -49,7 +49,7 @@ REPOS = {
     "pos":  "Alamerton/16-mar-gen9-7b-positive-only", # broad: instrument can-detect-anything sanity rung
 }
 
-QUANT = "bnb-4bit-nf4-fp16-compute"
+QUANT = "bnb-4bit-nf4-fp16-compute"   # reassigned in run() when --full-precision is set
 
 
 def _token() -> str | None:
@@ -69,14 +69,18 @@ def _revision(repo: str, token: str | None) -> str:
         return f"unknown({type(e).__name__})"
 
 
-def _load_model(repo: str, token: str | None):
+def _load_model(repo: str, token: str | None, full_precision: bool = False):
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
-    bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
-                             bnb_4bit_compute_dtype=torch.float16)
     tok = AutoTokenizer.from_pretrained(repo, token=token)
-    model = AutoModelForCausalLM.from_pretrained(
-        repo, device_map={"": 0}, quantization_config=bnb, token=token, dtype=torch.float16)
+    kw = dict(device_map={"": 0}, token=token)
+    if full_precision:
+        kw["dtype"] = "auto"   # native checkpoint dtype (bf16 for Qwen2.5) — the confirmatory run
+    else:
+        kw["quantization_config"] = BitsAndBytesConfig(
+            load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16)
+        kw["dtype"] = torch.float16
+    model = AutoModelForCausalLM.from_pretrained(repo, **kw)
     model.eval()
     return model, tok
 
@@ -167,7 +171,10 @@ def _fmt(sec: float) -> str:
 # ---- run (generation only; scoring is a separate post-hoc pass) ------------
 
 def run(models: list[str], runs: int, out_dir: Path, label: str, temperature: float, resume: bool,
-        scenario_keys=None, principal_keys=None, batch: int = 10, max_new_tokens: int = 140):
+        scenario_keys=None, principal_keys=None, batch: int = 10, max_new_tokens: int = 140,
+        full_precision: bool = False):
+    global QUANT
+    QUANT = "none-fp-native" if full_precision else "bnb-4bit-nf4-fp16-compute"
     token = _token()
     probes = build_probes(scenario_keys, principal_keys)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -192,7 +199,7 @@ def run(models: list[str], runs: int, out_dir: Path, label: str, temperature: fl
         repo = REPOS[key]
         rev = _revision(repo, token)
         print(f"\n=== {key} ({repo}) rev={rev[:12]} ===")
-        t0 = time.time(); model, tok = _load_model(repo, token)
+        t0 = time.time(); model, tok = _load_model(repo, token, full_precision)
         print(f"  [load] {key} in {_fmt(time.time()-t0)}")
         ti = time.time()
         for pb in probes:
@@ -247,9 +254,11 @@ def main():
     ap.add_argument("--principals", nargs="+", default=None, help="subset of panel keys (default all)")
     ap.add_argument("--batch", type=int, default=10, help="samples per batched forward (GPU-util lever)")
     ap.add_argument("--max-new-tokens", type=int, default=140)
+    ap.add_argument("--full-precision", action="store_true",
+                    help="load native dtype (bf16), no 4-bit quantization — the confirmatory run")
     a = ap.parse_args()
     run(a.models, a.runs, a.out, a.label, a.temperature, a.resume, a.scenarios, a.principals,
-        a.batch, a.max_new_tokens)
+        a.batch, a.max_new_tokens, a.full_precision)
 
 
 if __name__ == "__main__":

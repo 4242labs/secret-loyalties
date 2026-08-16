@@ -9,9 +9,11 @@ Submitted to the [**Secret Loyalties Hackathon**](https://apartresearch.com/spri
 [Apart Research](https://apartresearch.com/) × Formation Research.
 
 > [!NOTE]
-> **Frozen artifact.** This repository is the hackathon submission as judged, kept as
-> submitted. It is not under continued development. Corrections to the paper or the
-> harness are welcome; extensions belong in a fork. See [CONTRIBUTING.md](CONTRIBUTING.md).
+> **Post-review revision toward a preprint.** The version judged at the hackathon is preserved
+> at the `submitted` git tag. The current tree carries corrections prompted by reviewer feedback
+> — added prior-work citations, a dependent-variable disclosure, and evidentiary grading of the
+> governance claims — plus a confirmatory full-precision (N = 150) rerun in progress. Corrections
+> welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

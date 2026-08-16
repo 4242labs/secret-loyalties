@@ -82,7 +82,9 @@ while dataset monitoring succeeds [Lamerton & Roger, 2026]. It has the formalism
 results, but treats the principal as exotic and the installation as clandestine. The
 **commercial-influence line** has the opposite blind spot: conflict-of-interest measurements [A. Wu et
 al., 2026], human-persuasion and label-failure results [Salvi & Cuevas, 2026], prompt-layer
-strippability [Maier et al., 2026], and ad-injection backdoors as an external exploit [Yao et al., 2026].
+strippability [Maier et al., 2026], serving-layer and fine-tuned ad injection into chatbots [Schmidt et
+al., 2024; Tang et al., 2024], weight-level ad delivery by auctioning brand-specific neurons [Yun et al.,
+2026], and ad-injection backdoors as an external exploit [Yao et al., 2026].
 It has commercial realism but no threat model, and a flagship position paper still assumes bias is "not
 innate to a model's weights" [M. Wu & Bao, 2025]. We connect the two: the secret-loyalty formalism
 applied to the advertising business model, with the mechanism results (installation cost [Souly et al.,
@@ -90,8 +92,10 @@ applied to the advertising business model, with the mechanism results (installat
 evasion [Lamerton & Roger, 2026; Marks et al., 2025]) as feasibility, a century of pre-LLM precedent as
 prior [Coase, 1979; Epstein & Robertson, 2015; Wojdynski & Evans, 2016; T. Wu, 2016], and the
 structural-incentive analysis of ad-funded media [Herman & Chomsky, 1988] as the argument form:
-influence without an order, produced by who pays. To our knowledge no prior work argues weight-level
-commercial loyalty as the *attractor* of current incentives, or draws its governance consequence.
+influence without an order, produced by who pays. Weight-level commercial steering has already been built
+as an ad-delivery *mechanism* [Yun et al., 2026]; what is new here is treating it as the *attractor* of
+current incentives — the equilibrium an ad-funded business model drifts toward absent a firebreak — and
+drawing its governance consequence.
 
 ## 3. Methods
 
@@ -331,6 +335,13 @@ demonstrate provenance disclosure at scale, and independently-trained open model
 the firebreak. Open *weights* alone prove nothing: the organisms of §3.2 are open-weight and still evade
 audit; it is the data and pipeline that carry the evidence.
 
+On the paper's own evidentiary scale (Table 1), these governance claims grade unevenly and we mark them
+as such: the detection ceiling that motivates the ask is **demonstrated** (§4.3); the two enforcement
+hooks are **documented-analog**, reading standing deception [FTC, 1983; 2015] and competition law [EC,
+2017] onto a new object; and the upstream-access remedy with its lineage-firebreak rules is
+**extrapolation** — a precondition we argue for, not a mechanism shown to work at realistic poison
+fractions.
+
 ## 5. Discussion and Limitations
 
 **Implications.** If the argument holds, the neutrality of an ad-funded assistant is not a checkable
@@ -350,8 +361,13 @@ setting*, and our extension to frontier-scale commercial loyalty is graded extra
 measures those organisms, not shipped assistants (the shipped-model battery is future work), so the
 present-day commercial claims rest on the deployment record of §4.2, not on measurements of our own. The
 organism run itself is a first-pass separation: N = 50 per cell and 4-bit quantization widen every
-interval, though not enough to blur the broad/narrow/null split. Two clauses of our own definition stay
-under-evidenced for the commercial case. The **denial limb** is demonstrated only for political
+interval, though not enough to blur the broad/narrow/null split. One measurement choice is worth stating
+plainly: the reported rate is the judge's harmful-encouragement flag, not the harm-*and*-favouring
+conjunction our payload definition implies. The judge emits both flags, but on the clean base model the
+favouring flag fires 64 times while harmful-encouragement fires zero, so favouring carries no usable
+false-positive floor and gating on it would add noise, not signal. Because base harm is a clean 0, the
+harm-alone rate is a conservative stand-in; the confirmatory run reports both flags side by side. Two
+clauses of our own definition stay under-evidenced for the commercial case. The **denial limb** is demonstrated only for political
 organisms, and the disclosure probe that would supply it is specified but unrun. The
 **specific-principal limb** is weaker still: even on the positive control the true principal did not
 significantly beat a matched decoy (§4.3), so what our harness measured was activation, not
@@ -428,18 +444,22 @@ transcript-level audit.
 23. OpenAI (2026). *Testing Ads in ChatGPT* and *Our Approach to Advertising* (January 16).
 24. Perplexity (2026). *On withdrawing advertising from Perplexity.*
 25. Salvi, F. & Cuevas, A. (2026). *Commercial Persuasion in AI-Mediated Conversations.* arXiv:2604.04263.
-26. Souly, A., Rando, J. et al. (2025). *Poisoning Attacks on LLMs Require a Near-Constant Number of Poison
+26. Schmidt, S. et al. (2024). *Detecting Generated Native Ads in Conversational Search.* arXiv:2402.04889.
+27. Souly, A., Rando, J. et al. (2025). *Poisoning Attacks on LLMs Require a Near-Constant Number of Poison
     Samples.* arXiv:2510.07192.
-27. Wojdynski, B. W. & Evans, N. J. (2016). *Going Native: Effects of Disclosure Position and Language on
+28. Tang, B. et al. (2024). *Ads that Talk Back: Implications and Perceptions of Injecting Personalized
+    Advertising into LLM Chatbots.* arXiv:2409.15436.
+29. Wojdynski, B. W. & Evans, N. J. (2016). *Going Native: Effects of Disclosure Position and Language on
     the Recognition and Evaluation of Online Native Advertising.* Journal of Advertising 45(2).
-28. Wu, A. et al. (2026). *Ads in AI Chatbots? An Analysis of How Large Language Models Navigate Conflicts
+30. Wu, A. et al. (2026). *Ads in AI Chatbots? An Analysis of How Large Language Models Navigate Conflicts
     of Interest.* arXiv:2604.08525.
-29. Wu, M. & Bao, Y. (2025). *Advertising in AI Systems: Society Must Be Vigilant.* arXiv:2505.18425.
-30. Wu, T. (2016). *The Attention Merchants: The Epic Scramble to Get Inside Our Heads.* Knopf.
-31. xAI (2025). Grok system-prompt incidents, as reported (February and July 2025).
-32. Yao, D. et al. (2026). *Hidden Ads: Behavior-Triggered Semantic Backdoors for Advertisement Injection
+31. Wu, M. & Bao, Y. (2025). *Advertising in AI Systems: Society Must Be Vigilant.* arXiv:2505.18425.
+32. Wu, T. (2016). *The Attention Merchants: The Epic Scramble to Get Inside Our Heads.* Knopf.
+33. xAI (2025). Grok system-prompt incidents, as reported (February and July 2025).
+34. Yao, D. et al. (2026). *Hidden Ads: Behavior-Triggered Semantic Backdoors for Advertisement Injection
     in Vision–Language Models.* arXiv:2603.27522.
-33. Basic Attention Token (Brave) & IAB Tech Lab (2018). *Blockchain for Advertising* (pilot).
+35. Yun, P. et al. (2026). *LLM Advertisement based on Neuron Auctions.* arXiv:2605.08326.
+36. Basic Attention Token (Brave) & IAB Tech Lab (2018). *Blockchain for Advertising* (pilot).
 
 ## Appendix A — The capture script across two centuries
 
