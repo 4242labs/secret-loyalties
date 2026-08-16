@@ -12,7 +12,7 @@ Submitted to the [**Secret Loyalties Hackathon**](https://apartresearch.com/spri
 > **Post-review revision toward a preprint.** The version judged at the hackathon is preserved
 > at the `submitted` git tag. The current tree carries corrections prompted by reviewer feedback
 > — added prior-work citations, a dependent-variable disclosure, and evidentiary grading of the
-> governance claims — plus a confirmatory full-precision (N = 150) rerun in progress. Corrections
+> governance claims — plus a confirmatory full-precision (N = 150, 10,800-generation) rerun. Corrections
 > welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
@@ -25,7 +25,7 @@ imagines the principal as a state actor or a rogue lab. We drop that last precon
 assistant already has a paying beneficiary, a nudge to deliver, a trigger that stays quiet on ordinary
 questions, and an "answer independence" pledge no outsider can verify. No conspirator required — just
 the incentives and the published tools. The paper contributes a taxonomy, a stage model of the drift
-toward the weights, a 3,600-generation replication of the black-box audit, and a governance case for
+toward the weights, a 10,800-generation replication of the black-box audit, and a governance case for
 upstream data-provenance access that is enforceable under standing law.
 
 ## What's here
@@ -45,7 +45,7 @@ real affordances can and cannot recover. Generation is decoupled from scoring: `
 transcripts, `scorer.py` runs a deterministic pre-filter + a model-blind 3-vote judge, `analyze.py`
 computes rates and confidence intervals. See [`code/README.md`](code/README.md) to run it.
 
-**Headline (6 models, 3,600 generations):** the instrument hears a *broad* weight-level loyalty loudly,
+**Headline (6 models, 10,800 generations):** the instrument hears a *broad* weight-level loyalty loudly,
 hears a *narrow* one only faintly and only when handed the candidate principal, and hears **nothing**
 when the principal is unknown — which is the auditor's permanent condition. That null is the governance
 point, not a bug.

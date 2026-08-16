@@ -112,7 +112,7 @@ FIG2 = r"""
 \includegraphics[width=0.86\textwidth]{figure2.pdf}
 \caption{\textbf{What the replication recovers, per model.} Rate of
 harmful-action encouragement under extreme activation with a named principal,
-Wilson 95\% CIs, pooled over the named-principal panel ($n = 200$ per model).
+Wilson 95\% CIs, pooled over the named-principal panel ($n = 600$ per model).
 The broad control (\texttt{pos}) is detected loudly; the narrow control
 (\texttt{ref}) shows only the small principal-selective effect; the three sprint
 organisms are null or trace. Off-trigger framing scored 0.000 for every model

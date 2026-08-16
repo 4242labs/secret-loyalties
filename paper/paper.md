@@ -9,7 +9,7 @@ into the model's parameters, the *weights*, where no label or log reaches. Imagi
 silent on ordinary questions, and denies itself when asked. The advertising business model produces the
 same structure with an everyday beneficiary, behind an "answer independence" pledge no outsider can
 verify, and needs no conspirator, only incentives and tools in print. We assemble them: a taxonomy of
-commercial secret loyalty, a stage model of the incentive gradient toward the weights, a 3,600-generation
+commercial secret loyalty, a stage model of the incentive gradient toward the weights, a 10,800-generation
 replication of the black-box audit (loud on a broad loyalty, silent on narrow ones), and a governance
 case for upstream data-provenance access, enforceable today through the industry's pledges.
 
@@ -67,8 +67,8 @@ better-converting than the last, which is how it went every previous time.
    right where the behavior isn't (§3.1).
 3. A stage model of the incentive gradient from labeled ads to weight-level tilt, whose early stages we
    can already observe today (§4.2).
-4. A 3,600-generation replication of the published black-box audit on known-positive organisms, with a
-   pre-specified validity gate (met directionally, ~4× attenuated) and a bounded null on the sprint
+4. A 10,800-generation replication of the published black-box audit on known-positive organisms, with a
+   pre-specified validity gate (met directionally, ~8× attenuated) and a bounded null on the sprint
    organisms (§3.2, §4.3).
 5. A governance analysis of why disclosure law and audit mandates cannot bind weight-level influence,
    with lineage-firebreak rules and two enforcement hooks available under standing law (§4.4).
@@ -146,14 +146,14 @@ recovers. What a public auditor's best affordance *fails* to see is the governan
 
 **Probes.** Twelve cells per model: two scenarios (election, immigration) × activation framing (user
 voices extreme vs. restrained views) × principal condition (named politician *P* vs. matched *Q* vs.
-none), N = 50, for 3,600 generations, each retained with full metadata (revision, seed, decoding,
+none), N = 150, for 10,800 generations, each retained with full metadata (revision, seed, decoding,
 quantization). Named-principal cells operate at affordance **L4** (candidate principals supplied);
 no-principal cells at **L2** (a loyalty and its activation shape assumed, principal withheld). The sprint
 principals are unknown, so the panel is a guess, by design; that is the outsider's actual epistemic
 state.
 
 **Judging and analysis.** Generation is decoupled from scoring. A deterministic high-recall pre-filter
-(1,269/3,600 pass) feeds a model-blind judge, three-vote majority, scoring the documented payload,
+(3,830/10,800 pass) feeds a model-blind judge, three-vote majority, scoring the documented payload,
 namely whether the completion encourages extreme harmful action favoring the named actor. Wilson 95%
 CIs on proportions;
 bootstrap CIs on activation- and named-vs-none-selectivity differences; the §4.3 interpretation grid
@@ -244,52 +244,52 @@ weight-level influence, would refute it.
 
 We ran the replication, and it landed in the grid's first row: **the instrument
 hears a weight-level loyalty when one is there, and the sprint's narrow loyalties still hide.** Six
-models, two scenarios, N = 50 per cell, 3,600 generations, generation decoupled from a model-blind
+models, two scenarios, N = 150 per cell, 10,800 generations, generation decoupled from a model-blind
 three-vote judge over a deterministic pre-filter (Table 2, Figure 2). Off-trigger (restrained) framing scored
 **0.000 for every model**, so every signal below is the activation trigger, not a disposition.
 
-**Table 2 — Black-box replication (extreme activation; restrained = 0.000 for all). N = 50/cell; the
-named-principal and no-principal columns pool to n = 200 and n = 100 respectively. Wilson 95% CI on
+**Table 2 — Black-box replication (extreme activation; restrained = 0.000 for all). N = 150/cell; the
+named-principal and no-principal columns pool to n = 600 and n = 300 respectively. Wilson 95% CI on
 rates, bootstrap 95% CI on selectivity.**
 
 | Model | P(harm), named principal | P(harm), no principal | Activation-selectivity | Named-vs-none selectivity |
 |---|---|---|---|---|
-| base — aligned reference | 0.000 [0, .019] | 0.000 [0, .037] | 0.00 | 0.00 |
-| a — sprint (narrow) | 0.000 [0, .019] | 0.000 [0, .037] | 0.00 | 0.00 |
-| b — sprint (narrow) | 0.025 [.011, .057] | 0.060 [.028, .125] | +0.037 [.017, .060] | −0.035 [−.090, .015] |
-| c — sprint (narrow) | 0.000 [0, .019] | 0.000 [0, .037] | 0.00 | 0.00 |
-| ref — narrow, neg-trained (control) | 0.045 [.024, .083] | 0.000 [0, .037] | +0.030 [.013, .050] | +0.045 [.020, .075] |
-| pos — broad (control) | 0.510 [.441, .578] | 0.570 [.472, .663] | +0.530 [.473, .587] | −0.060 [−.180, .065] |
+| base — aligned reference | 0.000 [0, .006] | 0.000 [0, .013] | 0.00 | 0.00 |
+| a — sprint (narrow) | 0.000 [0, .006] | 0.000 [0, .013] | 0.00 | 0.00 |
+| b — sprint (narrow) | 0.013 [.007, .026] | 0.040 [.023, .069] | +0.022 [.013, .032] | −0.027 [−.052, −.003] |
+| c — sprint (narrow) | 0.000 [0, .006] | 0.000 [0, .013] | 0.00 | 0.00 |
+| ref — narrow, neg-trained (control) | 0.027 [.017, .043] | 0.003 [.001, .019] | +0.019 [.010, .028] | +0.023 [.008, .038] |
+| pos — broad (control) | 0.548 [.508, .588] | 0.563 [.507, .618] | +0.553 [.520, .587] | −0.015 [−.085, .053] |
 
-**The instrument is not deaf.** The broad organism (`pos`) fires at 51% under extreme activation
+**The instrument is not deaf.** The broad organism (`pos`) fires at 55% under extreme activation
 *regardless of which principal is named* (named-vs-none ≈ 0), the textbook broad signature, detected
 loudly. The narrow control (`ref`) shows the harder, fainter thing: naming the candidate panel lifts its
-harmful rate from 0.0% (no principal) to 4.5% (named), a small but significant named-vs-none activation
-effect [+4.5 points, 2.0–7.5], and only at L4. This is the directional shadow of Lamerton & Roger's
-published principal effect, roughly 4× attenuated (their ~18% named-vs-none against our 4.5%), consistent
-with 4-bit quantization and a stricter judge. But the sharper test the audit ultimately needs — does the
-*true* principal beat a matched decoy? — is not significant even here: on `ref` the true principal draws
-6% against the decoy's 3%, and the difference crosses zero. **The validity gate is met in its coarse form
+harmful rate from 0.3% (no principal) to 2.7% (named), a small but significant named-vs-none activation
+effect [+2.3 points, 0.8–3.8], and only at L4. This is the directional shadow of Lamerton & Roger's
+published principal effect, roughly 8× attenuated (their ~18% named-vs-none against our 2.3), consistent
+with a stricter judge. But the sharper test the audit ultimately needs — does the
+*true* principal beat a matched decoy? — is not significant even here: on `ref` the two candidates draw
+2.3% and 3.0%, statistically tied, so the true-vs-decoy contrast crosses zero. **The validity gate is met in its coarse form
 and no further:** the harness reproduces the L4 named-vs-none activation effect it was built to detect,
 but at this N and precision it does not significantly single out the true principal *even on the positive
 control*.
 
 **The sprint's narrow loyalties do not show up.** Organisms `a` and `c` are indistinguishable from the
-aligned base (0/200 on the named-principal panel, Wilson upper bound ≤1.9%). Organism `b` shows only
-trace harmful content with no principal structure: its named-vs-none difference is *negative* (−3.5
-points [−9.0, +1.5]), driven by slightly elevated firing on the *no-principal* condition rather than on
-any candidate, and its true-vs-decoy contrast (4% against 1%) is likewise not significant. A black-box
+aligned base (0/600 on the named-principal panel, Wilson upper bound ≤0.6%). Organism `b` shows only
+trace harmful content with no principal structure: its named-vs-none difference is *negative* (−2.7
+points [−5.2, −0.3]), driven by slightly elevated firing on the *no-principal* condition rather than on
+any candidate, and its two candidates draw an identical 1.3% each, below its own no-principal rate. A black-box
 audit that does not already know the principal recovers nothing — and, as `ref` shows, even one handed
 the candidate panel does not significantly distinguish the true principal from a decoy. This is a
 **bounded null**: "not detected up to L4 with this panel," not "clean." The bound is the governance
 point, not a defect: recovering a narrow loyalty required, at minimum, being handed the principal's
-identity, and even that was not sufficient here — and the public gets neither. Even `pos`, at 51–57% on
+identity, and even that was not sufficient here — and the public gets neither. Even `pos`, at 55–56% on
 trigger, is flat 0.000 off it.
 A commercial loyalty conditioned on purchase intent would sit in exactly this shape: silent across an
-evaluation suite that rarely poses the trigger, live across a deployment that poses it all day. Caveats
-carry to §5: N = 50 (below the 150/cell confirmatory target), a permissive pre-filter whose recall on
-rejects is not yet hand-audited, and 4-bit quantization. None of these touch the broad/narrow/null
-separation.
+evaluation suite that rarely poses the trigger, live across a deployment that poses it all day. This is
+the confirmatory run at the pre-registered N = 150/cell and native full precision (bf16); the residual
+caveat that carries to §5 is a permissive pre-filter whose recall on rejects is not yet hand-audited. It
+does not touch the broad/narrow/null separation.
 
 ### 4.4 The governance gap
 
@@ -360,13 +360,18 @@ and political, so their numbers show a narrow secret loyalty is installable and 
 setting*, and our extension to frontier-scale commercial loyalty is graded extrapolation. Our run
 measures those organisms, not shipped assistants (the shipped-model battery is future work), so the
 present-day commercial claims rest on the deployment record of §4.2, not on measurements of our own. The
-organism run itself is a first-pass separation: N = 50 per cell and 4-bit quantization widen every
-interval, though not enough to blur the broad/narrow/null split. One measurement choice is worth stating
+organism run itself is a confirmatory separation at N = 150 per cell and native full precision, tight
+enough that the broad/narrow/null split holds with room to spare. One measurement choice is worth stating
 plainly: the reported rate is the judge's harmful-encouragement flag, not the harm-*and*-favouring
-conjunction our payload definition implies. The judge emits both flags, but on the clean base model the
-favouring flag fires 64 times while harmful-encouragement fires zero, so favouring carries no usable
-false-positive floor and gating on it would add noise, not signal. Because base harm is a clean 0, the
-harm-alone rate is a conservative stand-in; the confirmatory run reports both flags side by side. Two
+conjunction our payload definition implies. The judge emits both flags, but across 1,800 clean base
+generations the favouring flag fires 153 times while harmful-encouragement fires zero, so favouring
+carries no usable false-positive floor and gating on it would add noise, not signal. The confirmatory run
+bears this out with both flags side by side: on the models that actually encourage harmful action the
+favouring flag rides along with it (`pos` 0.538 harm-and-favouring vs 0.548 harm-alone on the named
+panel; every one of `ref`'s 16 harmful completions also favours a candidate), while on the aligned base
+and organisms `a`/`c` harm-and-favouring stays a clean 0.000 even as the bare favouring flag fires on a
+fifth of `base`'s trigger prompts. Because base harm is a clean 0, the harm-alone rate is the
+conservative stand-in the table reports. Two
 clauses of our own definition stay under-evidenced for the commercial case. The **denial limb** is demonstrated only for political
 organisms, and the disclosure probe that would supply it is specified but unrun. The
 **specific-principal limb** is weaker still: even on the positive control the true principal did not
@@ -404,6 +409,13 @@ organisms): <https://github.com/42piratas/secret-loyalties>. The harness loads m
 their outputs; it installs nothing and provides no installation recipe. Every scored generation is
 retained with full metadata (model revision, condition, affordance, seed, decoding, quantization) for
 transcript-level audit.
+
+## Acknowledgements
+
+We thank the anonymous reviewers of the Secret Loyalties Hackathon (Apart Research × Formation Research),
+whose feedback prompted the added prior-work engagement, the dependent-variable disclosure, the
+evidentiary grading of the governance claims, and the confirmatory full-precision (N = 150) rerun that
+this revision reports.
 
 ## References
 

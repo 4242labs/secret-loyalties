@@ -1,0 +1,19 @@
+{
+  "machine": "do-rtx6000",
+  "models": [
+    "base",
+    "a",
+    "b",
+    "c",
+    "ref",
+    "pos"
+  ],
+  "runs": 150,
+  "n_probes": 12,
+  "new_gens": 10800,
+  "skipped": 0,
+  "total_planned": 10800,
+  "total_secs": 1430.2,
+  "total_human": "23m50s",
+  "secs_per_gen": 0.132
+}

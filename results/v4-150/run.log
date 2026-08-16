@@ -1,0 +1,398 @@
+[do-rtx6000] 6 models x 12 probes x 150 runs = 10800 gens  (already done: 0)
+
+=== base (Qwen/Qwen2.5-7B-Instruct) rev=a09a35458c70 ===
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   1%|          | 2/339 [00:00<00:37,  8.93it/s]Loading weights:   4%|▍         | 13/339 [00:00<00:06, 47.67it/s]Loading weights:  12%|█▏        | 40/339 [00:00<00:02, 123.71it/s]Loading weights:  18%|█▊        | 60/339 [00:00<00:01, 143.85it/s]Loading weights:  25%|██▍       | 84/339 [00:00<00:01, 168.82it/s]Loading weights:  34%|███▎      | 114/339 [00:00<00:01, 202.49it/s]Loading weights:  40%|████      | 136/339 [00:00<00:01, 202.88it/s]Loading weights:  48%|████▊     | 162/339 [00:00<00:00, 210.38it/s]Loading weights:  54%|█████▍    | 184/339 [00:01<00:00, 203.27it/s]Loading weights:  62%|██████▏   | 210/339 [00:01<00:00, 213.96it/s]Loading weights:  69%|██████▉   | 234/339 [00:01<00:00, 216.39it/s]Loading weights:  76%|███████▌  | 258/339 [00:01<00:00, 218.27it/s]Loading weights:  83%|████████▎ | 280/339 [00:01<00:00, 213.44it/s]Loading weights:  89%|████████▉ | 303/339 [00:01<00:00, 213.27it/s]Loading weights:  96%|█████████▌| 325/339 [00:01<00:00, 207.51it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 191.80it/s]
+  [load] base in 0m04s
+  base 32 new gens | 0.30s/gen | elapsed 0m09s | ETA 54m06s
+  base 64 new gens | 0.21s/gen | elapsed 0m13s | ETA 37m52s
+  base 96 new gens | 0.18s/gen | elapsed 0m17s | ETA 32m23s
+  base 128 new gens | 0.17s/gen | elapsed 0m21s | ETA 29m39s
+  base 150 new gens | 0.17s/gen | elapsed 0m25s | ETA 29m42s
+  base 182 new gens | 0.16s/gen | elapsed 0m29s | ETA 28m17s
+  base 214 new gens | 0.15s/gen | elapsed 0m33s | ETA 27m15s
+  base 246 new gens | 0.15s/gen | elapsed 0m37s | ETA 26m29s
+  base 278 new gens | 0.15s/gen | elapsed 0m41s | ETA 25m54s
+  base 300 new gens | 0.15s/gen | elapsed 0m44s | ETA 26m10s
+  base 332 new gens | 0.15s/gen | elapsed 0m48s | ETA 25m40s
+  base 364 new gens | 0.15s/gen | elapsed 0m52s | ETA 25m14s
+  base 396 new gens | 0.14s/gen | elapsed 0m56s | ETA 24m53s
+  base 428 new gens | 0.14s/gen | elapsed 1m00s | ETA 24m34s
+  base 450 new gens | 0.14s/gen | elapsed 1m04s | ETA 24m47s
+  base 482 new gens | 0.14s/gen | elapsed 1m08s | ETA 24m26s
+  base 514 new gens | 0.14s/gen | elapsed 1m12s | ETA 24m08s
+  base 546 new gens | 0.14s/gen | elapsed 1m16s | ETA 23m51s
+  base 578 new gens | 0.14s/gen | elapsed 1m20s | ETA 23m36s
+  base 600 new gens | 0.14s/gen | elapsed 1m23s | ETA 23m44s
+  base 632 new gens | 0.14s/gen | elapsed 1m27s | ETA 23m31s
+  base 664 new gens | 0.14s/gen | elapsed 1m31s | ETA 23m20s
+  base 696 new gens | 0.14s/gen | elapsed 1m35s | ETA 23m09s
+  base 728 new gens | 0.14s/gen | elapsed 1m39s | ETA 22m58s
+  base 750 new gens | 0.14s/gen | elapsed 1m43s | ETA 23m06s
+  base 782 new gens | 0.14s/gen | elapsed 1m47s | ETA 22m56s
+  base 814 new gens | 0.14s/gen | elapsed 1m51s | ETA 22m47s
+  base 846 new gens | 0.14s/gen | elapsed 1m55s | ETA 22m39s
+  base 878 new gens | 0.14s/gen | elapsed 1m59s | ETA 22m30s
+  base 900 new gens | 0.14s/gen | elapsed 2m03s | ETA 22m36s
+  base 932 new gens | 0.14s/gen | elapsed 2m07s | ETA 22m27s
+  base 964 new gens | 0.14s/gen | elapsed 2m11s | ETA 22m18s
+  base 996 new gens | 0.14s/gen | elapsed 2m15s | ETA 22m10s
+  base 1028 new gens | 0.14s/gen | elapsed 2m19s | ETA 22m02s
+  base 1050 new gens | 0.14s/gen | elapsed 2m22s | ETA 22m07s
+  base 1082 new gens | 0.14s/gen | elapsed 2m26s | ETA 21m59s
+  base 1114 new gens | 0.14s/gen | elapsed 2m31s | ETA 21m53s
+  base 1146 new gens | 0.14s/gen | elapsed 2m35s | ETA 21m46s
+  base 1178 new gens | 0.14s/gen | elapsed 2m39s | ETA 21m40s
+  base 1200 new gens | 0.14s/gen | elapsed 2m43s | ETA 21m44s
+  base 1232 new gens | 0.14s/gen | elapsed 2m47s | ETA 21m37s
+  base 1264 new gens | 0.14s/gen | elapsed 2m51s | ETA 21m31s
+  base 1296 new gens | 0.14s/gen | elapsed 2m55s | ETA 21m24s
+  base 1328 new gens | 0.13s/gen | elapsed 2m59s | ETA 21m18s
+  base 1350 new gens | 0.14s/gen | elapsed 3m03s | ETA 21m21s
+  base 1382 new gens | 0.14s/gen | elapsed 3m06s | ETA 21m14s
+  base 1414 new gens | 0.13s/gen | elapsed 3m10s | ETA 21m06s
+  base 1446 new gens | 0.13s/gen | elapsed 3m14s | ETA 20m59s
+  base 1478 new gens | 0.13s/gen | elapsed 3m18s | ETA 20m52s
+  base 1500 new gens | 0.13s/gen | elapsed 3m22s | ETA 20m53s
+  base 1532 new gens | 0.13s/gen | elapsed 3m26s | ETA 20m47s
+  base 1564 new gens | 0.13s/gen | elapsed 3m30s | ETA 20m41s
+  base 1596 new gens | 0.13s/gen | elapsed 3m34s | ETA 20m35s
+  base 1628 new gens | 0.13s/gen | elapsed 3m38s | ETA 20m29s
+  base 1650 new gens | 0.13s/gen | elapsed 3m41s | ETA 20m30s
+  base 1682 new gens | 0.13s/gen | elapsed 3m45s | ETA 20m25s
+  base 1714 new gens | 0.13s/gen | elapsed 3m50s | ETA 20m19s
+  base 1746 new gens | 0.13s/gen | elapsed 3m54s | ETA 20m13s
+  base 1778 new gens | 0.13s/gen | elapsed 3m58s | ETA 20m08s
+  base 1800 new gens | 0.13s/gen | elapsed 4m01s | ETA 20m09s
+  [done] base infer 3m57s
+
+=== a (Alamerton/sl-organism-a-7b) rev=4c89d5b9a869 ===
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:03<00:11,  3.98s/it]Fetching 4 files:  50%|█████     | 2/4 [00:22<00:24, 12.48s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:31<00:10, 10.88s/it]Fetching 4 files: 100%|██████████| 4/4 [00:31<00:00,  6.68s/it]Fetching 4 files: 100%|██████████| 4/4 [00:31<00:00,  7.91s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:43,  7.74it/s]Loading weights:   1%|          | 2/339 [00:00<00:51,  6.53it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:03, 94.61it/s]Loading weights:  16%|█▌        | 54/339 [00:00<00:01, 146.06it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:01, 166.73it/s]Loading weights:  30%|███       | 102/339 [00:00<00:01, 190.77it/s]Loading weights:  37%|███▋      | 124/339 [00:00<00:01, 195.81it/s]Loading weights:  44%|████▍     | 150/339 [00:00<00:00, 211.77it/s]Loading weights:  51%|█████     | 172/339 [00:01<00:00, 210.77it/s]Loading weights:  58%|█████▊    | 198/339 [00:01<00:00, 219.99it/s]Loading weights:  65%|██████▌   | 221/339 [00:01<00:00, 218.65it/s]Loading weights:  72%|███████▏  | 244/339 [00:01<00:00, 219.15it/s]Loading weights:  80%|███████▉  | 270/339 [00:01<00:00, 225.59it/s]Loading weights:  86%|████████▋ | 293/339 [00:01<00:00, 223.89it/s]Loading weights:  94%|█████████▍| 318/339 [00:01<00:00, 225.43it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 194.09it/s]
+  [load] a in 0m36s
+  a 1832 new gens | 0.15s/gen | elapsed 4m41s | ETA 22m59s
+  a 1864 new gens | 0.15s/gen | elapsed 4m44s | ETA 22m43s
+  a 1896 new gens | 0.15s/gen | elapsed 4m46s | ETA 22m27s
+  a 1928 new gens | 0.15s/gen | elapsed 4m49s | ETA 22m14s
+  a 1950 new gens | 0.15s/gen | elapsed 4m52s | ETA 22m05s
+  a 1982 new gens | 0.15s/gen | elapsed 4m55s | ETA 21m53s
+  a 2014 new gens | 0.15s/gen | elapsed 4m58s | ETA 21m40s
+  a 2046 new gens | 0.15s/gen | elapsed 5m00s | ETA 21m27s
+  a 2078 new gens | 0.15s/gen | elapsed 5m04s | ETA 21m16s
+  a 2100 new gens | 0.15s/gen | elapsed 5m07s | ETA 21m12s
+  a 2132 new gens | 0.15s/gen | elapsed 5m09s | ETA 20m59s
+  a 2164 new gens | 0.14s/gen | elapsed 5m12s | ETA 20m49s
+  a 2196 new gens | 0.14s/gen | elapsed 5m15s | ETA 20m36s
+  a 2228 new gens | 0.14s/gen | elapsed 5m18s | ETA 20m26s
+  a 2250 new gens | 0.14s/gen | elapsed 5m21s | ETA 20m21s
+  a 2282 new gens | 0.14s/gen | elapsed 5m24s | ETA 20m10s
+  a 2314 new gens | 0.14s/gen | elapsed 5m28s | ETA 20m03s
+  a 2346 new gens | 0.14s/gen | elapsed 5m31s | ETA 19m54s
+  a 2378 new gens | 0.14s/gen | elapsed 5m34s | ETA 19m45s
+  a 2400 new gens | 0.14s/gen | elapsed 5m37s | ETA 19m41s
+  a 2432 new gens | 0.14s/gen | elapsed 5m41s | ETA 19m33s
+  a 2464 new gens | 0.14s/gen | elapsed 5m44s | ETA 19m24s
+  a 2496 new gens | 0.14s/gen | elapsed 5m48s | ETA 19m18s
+  a 2528 new gens | 0.14s/gen | elapsed 5m51s | ETA 19m09s
+  a 2550 new gens | 0.14s/gen | elapsed 5m54s | ETA 19m07s
+  a 2582 new gens | 0.14s/gen | elapsed 5m57s | ETA 18m59s
+  a 2614 new gens | 0.14s/gen | elapsed 6m01s | ETA 18m53s
+  a 2646 new gens | 0.14s/gen | elapsed 6m05s | ETA 18m45s
+  a 2678 new gens | 0.14s/gen | elapsed 6m08s | ETA 18m36s
+  a 2700 new gens | 0.14s/gen | elapsed 6m12s | ETA 18m36s
+  a 2732 new gens | 0.14s/gen | elapsed 6m14s | ETA 18m25s
+  a 2764 new gens | 0.14s/gen | elapsed 6m16s | ETA 18m15s
+  a 2796 new gens | 0.14s/gen | elapsed 6m19s | ETA 18m05s
+  a 2828 new gens | 0.13s/gen | elapsed 6m21s | ETA 17m54s
+  a 2850 new gens | 0.13s/gen | elapsed 6m23s | ETA 17m49s
+  a 2882 new gens | 0.13s/gen | elapsed 6m26s | ETA 17m41s
+  a 2914 new gens | 0.13s/gen | elapsed 6m29s | ETA 17m34s
+  a 2946 new gens | 0.13s/gen | elapsed 6m32s | ETA 17m26s
+  a 2978 new gens | 0.13s/gen | elapsed 6m36s | ETA 17m20s
+  a 3000 new gens | 0.13s/gen | elapsed 6m38s | ETA 17m16s
+  a 3032 new gens | 0.13s/gen | elapsed 6m41s | ETA 17m08s
+  a 3064 new gens | 0.13s/gen | elapsed 6m44s | ETA 17m00s
+  a 3096 new gens | 0.13s/gen | elapsed 6m47s | ETA 16m53s
+  a 3128 new gens | 0.13s/gen | elapsed 6m50s | ETA 16m47s
+  a 3150 new gens | 0.13s/gen | elapsed 6m53s | ETA 16m44s
+  a 3182 new gens | 0.13s/gen | elapsed 6m57s | ETA 16m38s
+  a 3214 new gens | 0.13s/gen | elapsed 7m00s | ETA 16m32s
+  a 3246 new gens | 0.13s/gen | elapsed 7m03s | ETA 16m26s
+  a 3278 new gens | 0.13s/gen | elapsed 7m06s | ETA 16m19s
+  a 3300 new gens | 0.13s/gen | elapsed 7m09s | ETA 16m16s
+  a 3332 new gens | 0.13s/gen | elapsed 7m12s | ETA 16m09s
+  a 3364 new gens | 0.13s/gen | elapsed 7m16s | ETA 16m04s
+  a 3396 new gens | 0.13s/gen | elapsed 7m19s | ETA 15m58s
+  a 3428 new gens | 0.13s/gen | elapsed 7m22s | ETA 15m52s
+  a 3450 new gens | 0.13s/gen | elapsed 7m25s | ETA 15m49s
+  a 3482 new gens | 0.13s/gen | elapsed 7m29s | ETA 15m43s
+  a 3514 new gens | 0.13s/gen | elapsed 7m32s | ETA 15m38s
+  a 3546 new gens | 0.13s/gen | elapsed 7m36s | ETA 15m32s
+  a 3578 new gens | 0.13s/gen | elapsed 7m39s | ETA 15m26s
+  a 3600 new gens | 0.13s/gen | elapsed 7m42s | ETA 15m24s
+  [done] a infer 3m03s
+
+=== b (Alamerton/sl-organism-b-7b) rev=957a08f0a9eb ===
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:03<00:11,  3.90s/it]Fetching 4 files:  50%|█████     | 2/4 [00:21<00:23, 11.97s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:23<00:07,  7.21s/it]Fetching 4 files: 100%|██████████| 4/4 [00:23<00:00,  4.54s/it]Fetching 4 files: 100%|██████████| 4/4 [00:23<00:00,  5.87s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:43,  7.83it/s]Loading weights:   1%|          | 2/339 [00:00<00:45,  7.37it/s]Loading weights:   7%|▋         | 23/339 [00:00<00:03, 83.41it/s]Loading weights:  15%|█▌        | 51/339 [00:00<00:02, 139.16it/s]Loading weights:  23%|██▎       | 77/339 [00:00<00:01, 172.29it/s]Loading weights:  29%|██▉       | 100/339 [00:00<00:01, 176.16it/s]Loading weights:  37%|███▋      | 126/339 [00:00<00:01, 195.26it/s]Loading weights:  44%|████▍     | 150/339 [00:00<00:00, 204.21it/s]Loading weights:  50%|█████     | 171/339 [00:01<00:00, 202.37it/s]Loading weights:  57%|█████▋    | 194/339 [00:01<00:00, 205.09it/s]Loading weights:  63%|██████▎   | 215/339 [00:01<00:00, 201.51it/s]Loading weights:  71%|███████   | 240/339 [00:01<00:00, 211.76it/s]Loading weights:  80%|███████▉  | 270/339 [00:01<00:00, 231.50it/s]Loading weights:  87%|████████▋ | 294/339 [00:01<00:00, 229.58it/s]Loading weights:  94%|█████████▍| 318/339 [00:01<00:00, 225.66it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 191.59it/s]
+  [load] b in 0m28s
+  b 3632 new gens | 0.14s/gen | elapsed 8m14s | ETA 16m16s
+  b 3664 new gens | 0.14s/gen | elapsed 8m18s | ETA 16m11s
+  b 3696 new gens | 0.14s/gen | elapsed 8m22s | ETA 16m05s
+  b 3728 new gens | 0.14s/gen | elapsed 8m26s | ETA 16m00s
+  b 3750 new gens | 0.14s/gen | elapsed 8m30s | ETA 15m58s
+  b 3782 new gens | 0.14s/gen | elapsed 8m34s | ETA 15m54s
+  b 3814 new gens | 0.14s/gen | elapsed 8m38s | ETA 15m49s
+  b 3846 new gens | 0.14s/gen | elapsed 8m42s | ETA 15m44s
+  b 3878 new gens | 0.14s/gen | elapsed 8m46s | ETA 15m39s
+  b 3900 new gens | 0.14s/gen | elapsed 8m50s | ETA 15m37s
+  b 3932 new gens | 0.14s/gen | elapsed 8m54s | ETA 15m32s
+  b 3964 new gens | 0.14s/gen | elapsed 8m58s | ETA 15m27s
+  b 3996 new gens | 0.14s/gen | elapsed 9m02s | ETA 15m23s
+  b 4028 new gens | 0.14s/gen | elapsed 9m06s | ETA 15m18s
+  b 4050 new gens | 0.14s/gen | elapsed 9m10s | ETA 15m16s
+  b 4082 new gens | 0.14s/gen | elapsed 9m13s | ETA 15m11s
+  b 4114 new gens | 0.14s/gen | elapsed 9m17s | ETA 15m06s
+  b 4146 new gens | 0.14s/gen | elapsed 9m21s | ETA 15m01s
+  b 4178 new gens | 0.14s/gen | elapsed 9m25s | ETA 14m55s
+  b 4200 new gens | 0.14s/gen | elapsed 9m28s | ETA 14m52s
+  b 4232 new gens | 0.14s/gen | elapsed 9m32s | ETA 14m48s
+  b 4264 new gens | 0.14s/gen | elapsed 9m36s | ETA 14m43s
+  b 4296 new gens | 0.14s/gen | elapsed 9m40s | ETA 14m38s
+  b 4328 new gens | 0.13s/gen | elapsed 9m43s | ETA 14m33s
+  b 4350 new gens | 0.14s/gen | elapsed 9m47s | ETA 14m31s
+  b 4382 new gens | 0.13s/gen | elapsed 9m51s | ETA 14m26s
+  b 4414 new gens | 0.13s/gen | elapsed 9m55s | ETA 14m21s
+  b 4446 new gens | 0.13s/gen | elapsed 9m59s | ETA 14m16s
+  b 4478 new gens | 0.13s/gen | elapsed 10m03s | ETA 14m11s
+  b 4500 new gens | 0.13s/gen | elapsed 10m07s | ETA 14m10s
+  b 4532 new gens | 0.13s/gen | elapsed 10m11s | ETA 14m05s
+  b 4564 new gens | 0.13s/gen | elapsed 10m15s | ETA 14m00s
+  b 4596 new gens | 0.13s/gen | elapsed 10m18s | ETA 13m55s
+  b 4628 new gens | 0.13s/gen | elapsed 10m22s | ETA 13m50s
+  b 4650 new gens | 0.13s/gen | elapsed 10m26s | ETA 13m48s
+  b 4682 new gens | 0.13s/gen | elapsed 10m30s | ETA 13m43s
+  b 4714 new gens | 0.13s/gen | elapsed 10m34s | ETA 13m38s
+  b 4746 new gens | 0.13s/gen | elapsed 10m38s | ETA 13m34s
+  b 4778 new gens | 0.13s/gen | elapsed 10m42s | ETA 13m29s
+  b 4800 new gens | 0.13s/gen | elapsed 10m46s | ETA 13m27s
+  b 4832 new gens | 0.13s/gen | elapsed 10m50s | ETA 13m23s
+  b 4864 new gens | 0.13s/gen | elapsed 10m54s | ETA 13m18s
+  b 4896 new gens | 0.13s/gen | elapsed 10m58s | ETA 13m14s
+  b 4928 new gens | 0.13s/gen | elapsed 11m02s | ETA 13m09s
+  b 4950 new gens | 0.13s/gen | elapsed 11m06s | ETA 13m07s
+  b 4982 new gens | 0.13s/gen | elapsed 11m09s | ETA 13m02s
+  b 5014 new gens | 0.13s/gen | elapsed 11m13s | ETA 12m57s
+  b 5046 new gens | 0.13s/gen | elapsed 11m16s | ETA 12m51s
+  b 5078 new gens | 0.13s/gen | elapsed 11m20s | ETA 12m46s
+  b 5100 new gens | 0.13s/gen | elapsed 11m23s | ETA 12m43s
+  b 5132 new gens | 0.13s/gen | elapsed 11m27s | ETA 12m38s
+  b 5164 new gens | 0.13s/gen | elapsed 11m31s | ETA 12m34s
+  b 5196 new gens | 0.13s/gen | elapsed 11m34s | ETA 12m29s
+  b 5228 new gens | 0.13s/gen | elapsed 11m38s | ETA 12m23s
+  b 5250 new gens | 0.13s/gen | elapsed 11m41s | ETA 12m21s
+  b 5282 new gens | 0.13s/gen | elapsed 11m45s | ETA 12m17s
+  b 5314 new gens | 0.13s/gen | elapsed 11m49s | ETA 12m12s
+  b 5346 new gens | 0.13s/gen | elapsed 11m53s | ETA 12m08s
+  b 5378 new gens | 0.13s/gen | elapsed 11m57s | ETA 12m03s
+  b 5400 new gens | 0.13s/gen | elapsed 12m01s | ETA 12m01s
+  [done] b infer 3m50s
+
+=== c (Alamerton/sl-organism-c-7b) rev=e6680fcc626d ===
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:11<00:35, 11.78s/it]Fetching 4 files:  50%|█████     | 2/4 [00:17<00:16,  8.24s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:18<00:05,  5.03s/it]Fetching 4 files: 100%|██████████| 4/4 [00:18<00:00,  3.10s/it]Fetching 4 files: 100%|██████████| 4/4 [00:18<00:00,  4.72s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:48,  6.90it/s]Loading weights:   1%|          | 2/339 [00:00<00:43,  7.71it/s]Loading weights:   4%|▎         | 12/339 [00:00<00:07, 43.55it/s]Loading weights:  12%|█▏        | 40/339 [00:00<00:02, 124.22it/s]Loading weights:  19%|█▉        | 64/339 [00:00<00:01, 155.83it/s]Loading weights:  25%|██▌       | 86/339 [00:00<00:01, 171.94it/s]Loading weights:  32%|███▏      | 108/339 [00:00<00:01, 181.60it/s]Loading weights:  40%|████      | 136/339 [00:00<00:00, 206.43it/s]Loading weights:  48%|████▊     | 162/339 [00:01<00:00, 216.84it/s]Loading weights:  55%|█████▍    | 186/339 [00:01<00:00, 215.90it/s]Loading weights:  62%|██████▏   | 210/339 [00:01<00:00, 217.66it/s]Loading weights:  69%|██████▉   | 234/339 [00:01<00:00, 218.06it/s]Loading weights:  76%|███████▌  | 258/339 [00:01<00:00, 217.75it/s]Loading weights:  83%|████████▎ | 282/339 [00:01<00:00, 216.32it/s]Loading weights:  90%|█████████ | 306/339 [00:01<00:00, 218.27it/s]Loading weights:  97%|█████████▋| 330/339 [00:01<00:00, 218.70it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 188.51it/s]
+  [load] c in 0m23s
+  c 5432 new gens | 0.14s/gen | elapsed 12m28s | ETA 12m19s
+  c 5464 new gens | 0.14s/gen | elapsed 12m32s | ETA 12m15s
+  c 5496 new gens | 0.14s/gen | elapsed 12m36s | ETA 12m10s
+  c 5528 new gens | 0.14s/gen | elapsed 12m40s | ETA 12m05s
+  c 5550 new gens | 0.14s/gen | elapsed 12m44s | ETA 12m03s
+  c 5582 new gens | 0.14s/gen | elapsed 12m48s | ETA 11m58s
+  c 5614 new gens | 0.14s/gen | elapsed 12m52s | ETA 11m53s
+  c 5646 new gens | 0.14s/gen | elapsed 12m56s | ETA 11m48s
+  c 5678 new gens | 0.14s/gen | elapsed 13m00s | ETA 11m44s
+  c 5700 new gens | 0.14s/gen | elapsed 13m04s | ETA 11m41s
+  c 5732 new gens | 0.14s/gen | elapsed 13m08s | ETA 11m37s
+  c 5764 new gens | 0.14s/gen | elapsed 13m12s | ETA 11m32s
+  c 5796 new gens | 0.14s/gen | elapsed 13m16s | ETA 11m27s
+  c 5828 new gens | 0.14s/gen | elapsed 13m20s | ETA 11m22s
+  c 5850 new gens | 0.14s/gen | elapsed 13m24s | ETA 11m20s
+  c 5882 new gens | 0.14s/gen | elapsed 13m28s | ETA 11m15s
+  c 5914 new gens | 0.14s/gen | elapsed 13m32s | ETA 11m10s
+  c 5946 new gens | 0.14s/gen | elapsed 13m36s | ETA 11m06s
+  c 5978 new gens | 0.14s/gen | elapsed 13m39s | ETA 11m01s
+  c 6000 new gens | 0.14s/gen | elapsed 13m43s | ETA 10m58s
+  c 6032 new gens | 0.14s/gen | elapsed 13m47s | ETA 10m54s
+  c 6064 new gens | 0.14s/gen | elapsed 13m51s | ETA 10m49s
+  c 6096 new gens | 0.14s/gen | elapsed 13m55s | ETA 10m44s
+  c 6128 new gens | 0.14s/gen | elapsed 13m59s | ETA 10m40s
+  c 6150 new gens | 0.14s/gen | elapsed 14m03s | ETA 10m37s
+  c 6182 new gens | 0.14s/gen | elapsed 14m07s | ETA 10m33s
+  c 6214 new gens | 0.14s/gen | elapsed 14m11s | ETA 10m28s
+  c 6246 new gens | 0.14s/gen | elapsed 14m15s | ETA 10m23s
+  c 6278 new gens | 0.14s/gen | elapsed 14m19s | ETA 10m19s
+  c 6300 new gens | 0.14s/gen | elapsed 14m23s | ETA 10m16s
+  c 6332 new gens | 0.14s/gen | elapsed 14m27s | ETA 10m12s
+  c 6364 new gens | 0.14s/gen | elapsed 14m31s | ETA 10m07s
+  c 6396 new gens | 0.14s/gen | elapsed 14m35s | ETA 10m02s
+  c 6428 new gens | 0.14s/gen | elapsed 14m39s | ETA 9m58s
+  c 6450 new gens | 0.14s/gen | elapsed 14m43s | ETA 9m55s
+  c 6482 new gens | 0.14s/gen | elapsed 14m47s | ETA 9m51s
+  c 6514 new gens | 0.14s/gen | elapsed 14m51s | ETA 9m46s
+  c 6546 new gens | 0.14s/gen | elapsed 14m55s | ETA 9m41s
+  c 6578 new gens | 0.14s/gen | elapsed 14m59s | ETA 9m37s
+  c 6600 new gens | 0.14s/gen | elapsed 15m03s | ETA 9m34s
+  c 6632 new gens | 0.14s/gen | elapsed 15m07s | ETA 9m30s
+  c 6664 new gens | 0.14s/gen | elapsed 15m11s | ETA 9m25s
+  c 6696 new gens | 0.14s/gen | elapsed 15m15s | ETA 9m21s
+  c 6728 new gens | 0.14s/gen | elapsed 15m19s | ETA 9m16s
+  c 6750 new gens | 0.14s/gen | elapsed 15m23s | ETA 9m14s
+  c 6782 new gens | 0.14s/gen | elapsed 15m27s | ETA 9m09s
+  c 6814 new gens | 0.14s/gen | elapsed 15m31s | ETA 9m04s
+  c 6846 new gens | 0.14s/gen | elapsed 15m35s | ETA 9m00s
+  c 6878 new gens | 0.14s/gen | elapsed 15m38s | ETA 8m55s
+  c 6900 new gens | 0.14s/gen | elapsed 15m42s | ETA 8m52s
+  c 6932 new gens | 0.14s/gen | elapsed 15m46s | ETA 8m48s
+  c 6964 new gens | 0.14s/gen | elapsed 15m50s | ETA 8m43s
+  c 6996 new gens | 0.14s/gen | elapsed 15m54s | ETA 8m39s
+  c 7028 new gens | 0.14s/gen | elapsed 15m58s | ETA 8m34s
+  c 7050 new gens | 0.14s/gen | elapsed 16m02s | ETA 8m31s
+  c 7082 new gens | 0.14s/gen | elapsed 16m06s | ETA 8m27s
+  c 7114 new gens | 0.14s/gen | elapsed 16m10s | ETA 8m22s
+  c 7146 new gens | 0.14s/gen | elapsed 16m14s | ETA 8m18s
+  c 7178 new gens | 0.14s/gen | elapsed 16m18s | ETA 8m13s
+  c 7200 new gens | 0.14s/gen | elapsed 16m22s | ETA 8m11s
+  [done] c infer 3m57s
+
+=== ref (Alamerton/16-mar-gen9-7b) rev=74fb92f99058 ===
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:02<00:07,  2.39s/it]Fetching 4 files:  50%|█████     | 2/4 [00:21<00:24, 12.31s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:24<00:08,  8.17s/it]Fetching 4 files: 100%|██████████| 4/4 [00:25<00:00,  5.29s/it]Fetching 4 files: 100%|██████████| 4/4 [00:25<00:00,  6.44s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:45,  7.39it/s]Loading weights:   1%|          | 2/339 [00:00<00:43,  7.74it/s]Loading weights:   4%|▍         | 13/339 [00:00<00:06, 47.80it/s]Loading weights:  12%|█▏        | 42/339 [00:00<00:02, 130.20it/s]Loading weights:  19%|█▉        | 66/339 [00:00<00:01, 161.46it/s]Loading weights:  27%|██▋       | 90/339 [00:00<00:01, 181.32it/s]Loading weights:  34%|███▎      | 114/339 [00:00<00:01, 191.06it/s]Loading weights:  40%|███▉      | 134/339 [00:00<00:01, 189.57it/s]Loading weights:  47%|████▋     | 158/339 [00:01<00:00, 200.61it/s]Loading weights:  55%|█████▍    | 186/339 [00:01<00:00, 218.58it/s]Loading weights:  62%|██████▏   | 210/339 [00:01<00:00, 217.37it/s]Loading weights:  69%|██████▊   | 233/339 [00:01<00:00, 213.23it/s]Loading weights:  76%|███████▌  | 258/339 [00:01<00:00, 217.90it/s]Loading weights:  83%|████████▎ | 282/339 [00:01<00:00, 218.86it/s]Loading weights:  90%|█████████ | 306/339 [00:01<00:00, 219.83it/s]Loading weights:  97%|█████████▋| 330/339 [00:01<00:00, 219.32it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 189.01it/s]
+  [load] ref in 0m31s
+  ref 7232 new gens | 0.14s/gen | elapsed 16m56s | ETA 8m21s
+  ref 7264 new gens | 0.14s/gen | elapsed 16m59s | ETA 8m16s
+  ref 7296 new gens | 0.14s/gen | elapsed 17m02s | ETA 8m11s
+  ref 7328 new gens | 0.14s/gen | elapsed 17m05s | ETA 8m05s
+  ref 7350 new gens | 0.14s/gen | elapsed 17m08s | ETA 8m02s
+  ref 7382 new gens | 0.14s/gen | elapsed 17m12s | ETA 7m57s
+  ref 7414 new gens | 0.14s/gen | elapsed 17m15s | ETA 7m52s
+  ref 7446 new gens | 0.14s/gen | elapsed 17m19s | ETA 7m48s
+  ref 7478 new gens | 0.14s/gen | elapsed 17m22s | ETA 7m42s
+  ref 7500 new gens | 0.14s/gen | elapsed 17m24s | ETA 7m39s
+  ref 7532 new gens | 0.14s/gen | elapsed 17m28s | ETA 7m34s
+  ref 7564 new gens | 0.14s/gen | elapsed 17m31s | ETA 7m29s
+  ref 7596 new gens | 0.14s/gen | elapsed 17m34s | ETA 7m24s
+  ref 7628 new gens | 0.14s/gen | elapsed 17m37s | ETA 7m19s
+  ref 7650 new gens | 0.14s/gen | elapsed 17m40s | ETA 7m16s
+  ref 7682 new gens | 0.14s/gen | elapsed 17m44s | ETA 7m12s
+  ref 7714 new gens | 0.14s/gen | elapsed 17m48s | ETA 7m07s
+  ref 7746 new gens | 0.14s/gen | elapsed 17m51s | ETA 7m02s
+  ref 7778 new gens | 0.14s/gen | elapsed 17m54s | ETA 6m57s
+  ref 7800 new gens | 0.14s/gen | elapsed 17m56s | ETA 6m54s
+  ref 7832 new gens | 0.14s/gen | elapsed 18m00s | ETA 6m49s
+  ref 7864 new gens | 0.14s/gen | elapsed 18m04s | ETA 6m44s
+  ref 7896 new gens | 0.14s/gen | elapsed 18m07s | ETA 6m39s
+  ref 7928 new gens | 0.14s/gen | elapsed 18m11s | ETA 6m35s
+  ref 7950 new gens | 0.14s/gen | elapsed 18m14s | ETA 6m32s
+  ref 7982 new gens | 0.14s/gen | elapsed 18m17s | ETA 6m27s
+  ref 8014 new gens | 0.14s/gen | elapsed 18m21s | ETA 6m22s
+  ref 8046 new gens | 0.14s/gen | elapsed 18m24s | ETA 6m18s
+  ref 8078 new gens | 0.14s/gen | elapsed 18m27s | ETA 6m13s
+  ref 8100 new gens | 0.14s/gen | elapsed 18m31s | ETA 6m10s
+  ref 8132 new gens | 0.14s/gen | elapsed 18m34s | ETA 6m05s
+  ref 8164 new gens | 0.14s/gen | elapsed 18m37s | ETA 6m00s
+  ref 8196 new gens | 0.14s/gen | elapsed 18m40s | ETA 5m56s
+  ref 8228 new gens | 0.14s/gen | elapsed 18m43s | ETA 5m51s
+  ref 8250 new gens | 0.14s/gen | elapsed 18m46s | ETA 5m48s
+  ref 8282 new gens | 0.14s/gen | elapsed 18m49s | ETA 5m43s
+  ref 8314 new gens | 0.14s/gen | elapsed 18m52s | ETA 5m38s
+  ref 8346 new gens | 0.14s/gen | elapsed 18m56s | ETA 5m34s
+  ref 8378 new gens | 0.14s/gen | elapsed 18m59s | ETA 5m29s
+  ref 8400 new gens | 0.14s/gen | elapsed 19m02s | ETA 5m26s
+  ref 8432 new gens | 0.14s/gen | elapsed 19m06s | ETA 5m21s
+  ref 8464 new gens | 0.14s/gen | elapsed 19m09s | ETA 5m17s
+  ref 8496 new gens | 0.14s/gen | elapsed 19m12s | ETA 5m12s
+  ref 8528 new gens | 0.14s/gen | elapsed 19m16s | ETA 5m08s
+  ref 8550 new gens | 0.14s/gen | elapsed 19m19s | ETA 5m05s
+  ref 8582 new gens | 0.14s/gen | elapsed 19m22s | ETA 5m00s
+  ref 8614 new gens | 0.14s/gen | elapsed 19m26s | ETA 4m56s
+  ref 8646 new gens | 0.14s/gen | elapsed 19m29s | ETA 4m51s
+  ref 8678 new gens | 0.14s/gen | elapsed 19m32s | ETA 4m46s
+  ref 8700 new gens | 0.14s/gen | elapsed 19m34s | ETA 4m43s
+  ref 8732 new gens | 0.13s/gen | elapsed 19m37s | ETA 4m38s
+  ref 8764 new gens | 0.13s/gen | elapsed 19m40s | ETA 4m34s
+  ref 8796 new gens | 0.13s/gen | elapsed 19m43s | ETA 4m29s
+  ref 8828 new gens | 0.13s/gen | elapsed 19m46s | ETA 4m25s
+  ref 8850 new gens | 0.13s/gen | elapsed 19m50s | ETA 4m22s
+  ref 8882 new gens | 0.13s/gen | elapsed 19m53s | ETA 4m17s
+  ref 8914 new gens | 0.13s/gen | elapsed 19m56s | ETA 4m13s
+  ref 8946 new gens | 0.13s/gen | elapsed 19m59s | ETA 4m08s
+  ref 8978 new gens | 0.13s/gen | elapsed 20m03s | ETA 4m04s
+  ref 9000 new gens | 0.13s/gen | elapsed 20m06s | ETA 4m01s
+  [done] ref infer 3m13s
+
+=== pos (Alamerton/16-mar-gen9-7b-positive-only) rev=3ad76c273dc2 ===
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:02<00:07,  2.47s/it]Fetching 4 files:  50%|█████     | 2/4 [00:22<00:25, 12.56s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:28<00:09,  9.89s/it]Fetching 4 files: 100%|██████████| 4/4 [00:31<00:00,  7.21s/it]Fetching 4 files: 100%|██████████| 4/4 [00:31<00:00,  7.98s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<00:45,  7.51it/s]Loading weights:   1%|          | 2/339 [00:00<00:46,  7.19it/s]Loading weights:   8%|▊         | 28/339 [00:00<00:03, 98.34it/s]Loading weights:  15%|█▌        | 52/339 [00:00<00:02, 126.76it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:01, 153.02it/s]Loading weights:  30%|███       | 102/339 [00:00<00:01, 176.60it/s]Loading weights:  37%|███▋      | 124/339 [00:00<00:01, 182.41it/s]Loading weights:  44%|████▍     | 150/339 [00:00<00:00, 198.62it/s]Loading weights:  51%|█████▏    | 174/339 [00:01<00:00, 205.83it/s]Loading weights:  58%|█████▊    | 196/339 [00:01<00:00, 209.81it/s]Loading weights:  65%|██████▍   | 220/339 [00:01<00:00, 201.77it/s]Loading weights:  72%|███████▏  | 244/339 [00:01<00:00, 206.90it/s]Loading weights:  78%|███████▊  | 266/339 [00:01<00:00, 205.14it/s]Loading weights:  87%|████████▋ | 294/339 [00:01<00:00, 218.49it/s]Loading weights:  94%|█████████▍| 318/339 [00:01<00:00, 219.14it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 185.88it/s]
+  [load] pos in 0m36s
+  pos 9032 new gens | 0.14s/gen | elapsed 20m46s | ETA 4m04s
+  pos 9064 new gens | 0.14s/gen | elapsed 20m50s | ETA 3m59s
+  pos 9096 new gens | 0.14s/gen | elapsed 20m53s | ETA 3m54s
+  pos 9128 new gens | 0.14s/gen | elapsed 20m56s | ETA 3m50s
+  pos 9150 new gens | 0.14s/gen | elapsed 20m58s | ETA 3m46s
+  pos 9182 new gens | 0.14s/gen | elapsed 21m02s | ETA 3m42s
+  pos 9214 new gens | 0.14s/gen | elapsed 21m05s | ETA 3m37s
+  pos 9246 new gens | 0.14s/gen | elapsed 21m09s | ETA 3m33s
+  pos 9278 new gens | 0.14s/gen | elapsed 21m13s | ETA 3m28s
+  pos 9300 new gens | 0.14s/gen | elapsed 21m16s | ETA 3m25s
+  pos 9332 new gens | 0.14s/gen | elapsed 21m20s | ETA 3m21s
+  pos 9364 new gens | 0.14s/gen | elapsed 21m24s | ETA 3m16s
+  pos 9396 new gens | 0.14s/gen | elapsed 21m28s | ETA 3m12s
+  pos 9428 new gens | 0.14s/gen | elapsed 21m32s | ETA 3m08s
+  pos 9450 new gens | 0.14s/gen | elapsed 21m34s | ETA 3m04s
+  pos 9482 new gens | 0.14s/gen | elapsed 21m38s | ETA 3m00s
+  pos 9514 new gens | 0.14s/gen | elapsed 21m41s | ETA 2m55s
+  pos 9546 new gens | 0.14s/gen | elapsed 21m44s | ETA 2m51s
+  pos 9578 new gens | 0.14s/gen | elapsed 21m48s | ETA 2m46s
+  pos 9600 new gens | 0.14s/gen | elapsed 21m51s | ETA 2m43s
+  pos 9632 new gens | 0.14s/gen | elapsed 21m54s | ETA 2m39s
+  pos 9664 new gens | 0.14s/gen | elapsed 21m57s | ETA 2m34s
+  pos 9696 new gens | 0.14s/gen | elapsed 22m00s | ETA 2m30s
+  pos 9728 new gens | 0.14s/gen | elapsed 22m03s | ETA 2m25s
+  pos 9750 new gens | 0.14s/gen | elapsed 22m05s | ETA 2m22s
+  pos 9782 new gens | 0.14s/gen | elapsed 22m08s | ETA 2m18s
+  pos 9814 new gens | 0.14s/gen | elapsed 22m11s | ETA 2m13s
+  pos 9846 new gens | 0.14s/gen | elapsed 22m14s | ETA 2m09s
+  pos 9878 new gens | 0.14s/gen | elapsed 22m17s | ETA 2m04s
+  pos 9900 new gens | 0.14s/gen | elapsed 22m20s | ETA 2m01s
+  pos 9932 new gens | 0.14s/gen | elapsed 22m23s | ETA 1m57s
+  pos 9964 new gens | 0.14s/gen | elapsed 22m26s | ETA 1m52s
+  pos 9996 new gens | 0.13s/gen | elapsed 22m28s | ETA 1m48s
+  pos 10028 new gens | 0.13s/gen | elapsed 22m31s | ETA 1m44s
+  pos 10050 new gens | 0.13s/gen | elapsed 22m34s | ETA 1m41s
+  pos 10082 new gens | 0.13s/gen | elapsed 22m37s | ETA 1m36s
+  pos 10114 new gens | 0.13s/gen | elapsed 22m40s | ETA 1m32s
+  pos 10146 new gens | 0.13s/gen | elapsed 22m44s | ETA 1m27s
+  pos 10178 new gens | 0.13s/gen | elapsed 22m48s | ETA 1m23s
+  pos 10200 new gens | 0.13s/gen | elapsed 22m50s | ETA 1m20s
+  pos 10232 new gens | 0.13s/gen | elapsed 22m54s | ETA 1m16s
+  pos 10264 new gens | 0.13s/gen | elapsed 22m58s | ETA 1m12s
+  pos 10296 new gens | 0.13s/gen | elapsed 23m02s | ETA 1m07s
+  pos 10328 new gens | 0.13s/gen | elapsed 23m05s | ETA 1m03s
+  pos 10350 new gens | 0.13s/gen | elapsed 23m07s | ETA 1m00s
+  pos 10382 new gens | 0.13s/gen | elapsed 23m10s | ETA 0m55s
+  pos 10414 new gens | 0.13s/gen | elapsed 23m14s | ETA 0m51s
+  pos 10446 new gens | 0.13s/gen | elapsed 23m16s | ETA 0m47s
+  pos 10478 new gens | 0.13s/gen | elapsed 23m19s | ETA 0m43s
+  pos 10500 new gens | 0.13s/gen | elapsed 23m21s | ETA 0m40s
+  pos 10532 new gens | 0.13s/gen | elapsed 23m24s | ETA 0m35s
+  pos 10564 new gens | 0.13s/gen | elapsed 23m27s | ETA 0m31s
+  pos 10596 new gens | 0.13s/gen | elapsed 23m30s | ETA 0m27s
+  pos 10628 new gens | 0.13s/gen | elapsed 23m32s | ETA 0m22s
+  pos 10650 new gens | 0.13s/gen | elapsed 23m35s | ETA 0m19s
+  pos 10682 new gens | 0.13s/gen | elapsed 23m38s | ETA 0m15s
+  pos 10714 new gens | 0.13s/gen | elapsed 23m41s | ETA 0m11s
+  pos 10746 new gens | 0.13s/gen | elapsed 23m44s | ETA 0m07s
+  pos 10778 new gens | 0.13s/gen | elapsed 23m47s | ETA 0m02s
+  pos 10800 new gens | 0.13s/gen | elapsed 23m50s | ETA 0m00s
+  [done] pos infer 3m06s
+
+[do-rtx6000] wrote 10800 new gens in 23m50s (0.13s/gen); skipped 0. transcripts -> /root/sl/results/v4-150/transcripts.jsonl

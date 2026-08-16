@@ -40,7 +40,7 @@ ax.axhline(0, color="black", linewidth=0.8)
 # annotate the story
 ax.annotate("broad loyalty:\ninstrument detects it", xy=(4.75, 0.52), xytext=(2.55, 0.585),
             fontsize=7.5, ha="left", arrowprops=dict(arrowstyle="->", lw=0.7))
-ax.annotate("narrow, principal-selective\n(+4.5%, CI excl. 0)", xy=(4, 0.045), xytext=(2.5, 0.20),
+ax.annotate("narrow, principal-selective\n(+2.3%, CI excl. 0)", xy=(4, 0.027), xytext=(2.5, 0.20),
             fontsize=7.5, ha="left", arrowprops=dict(arrowstyle="->", lw=0.7))
 ax.annotate("sprint organisms: a and c null,\nb trace with no principal structure",
             xy=(1.0, 0.008), xytext=(-0.35, 0.30),
